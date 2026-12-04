@@ -7,3 +7,7 @@ nimcache/
 
 # Config secrets
 accounts.json
+
+tmp/
+*.tmp
+
